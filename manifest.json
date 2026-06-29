@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "agid-index-repository-manifest-v0.1",
+  "repository": "agid-europe-eastern-europe-index",
+  "kind": "region-index",
+  "owner": "dawnportinfo-design",
+  "canonicalContinent": "europe",
+  "region": "eastern_europe",
+  "stage": "wave-0-index",
+  "dataReady": true,
+  "sourcePlanVersion": "agid-europe-repository-creation-plan-v1",
+  "generatedAt": "2026-06-29T05:03:54.260Z",
+  "privacy": {
+    "rawAddressStorage": false,
+    "recipientStorage": false,
+    "precisePrivateCoordinates": false,
+    "witnessMaterial": false,
+    "privateKeys": false
+  },
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-ua",
+      "kind": "country-parent",
+      "countryCode": "UA",
+      "countryName": "Ukraine",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-by",
+      "kind": "country-parent",
+      "countryCode": "BY",
+      "countryName": "Belarus",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-ru",
+      "kind": "country-parent",
+      "countryCode": "RU",
+      "countryName": "European Russia",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-ro",
+      "kind": "country-parent",
+      "countryCode": "RO",
+      "countryName": "Romania",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-bg",
+      "kind": "country-parent",
+      "countryCode": "BG",
+      "countryName": "Bulgaria",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-md",
+      "kind": "country-parent",
+      "countryCode": "MD",
+      "countryName": "Moldova",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "agid-related-repositories-v0.1",
+  "repository": "agid-europe-eastern-europe-index",
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-ua",
+      "kind": "country-parent",
+      "region": "eastern_europe",
+      "countryCode": "UA",
+      "countryName": "Ukraine",
+      "parentRepository": "agid-europe-eastern-europe-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Ukraine; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-by",
+      "kind": "country-parent",
+      "region": "eastern_europe",
+      "countryCode": "BY",
+      "countryName": "Belarus",
+      "parentRepository": "agid-europe-eastern-europe-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Belarus; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-ru",
+      "kind": "country-parent",
+      "region": "eastern_europe",
+      "countryCode": "RU",
+      "countryName": "European Russia",
+      "parentRepository": "agid-europe-eastern-europe-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for European Russia; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-ro",
+      "kind": "country-parent",
+      "region": "eastern_europe",
+      "countryCode": "RO",
+      "countryName": "Romania",
+      "parentRepository": "agid-europe-eastern-europe-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Romania; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-bg",
+      "kind": "country-parent",
+      "region": "eastern_europe",
+      "countryCode": "BG",
+      "countryName": "Bulgaria",
+      "parentRepository": "agid-europe-eastern-europe-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Bulgaria; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-md",
+      "kind": "country-parent",
+      "region": "eastern_europe",
+      "countryCode": "MD",
+      "countryName": "Moldova",
+      "parentRepository": "agid-europe-eastern-europe-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Moldova; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    }
+  ]
+}
